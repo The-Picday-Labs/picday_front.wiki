@@ -4,7 +4,7 @@
 
 
 # 2. 개발일지
-1주차
+### 1주차
  - [5월31일](https://github.com/The-Picday-Labs/picday_front/wiki/---url을입력---)
 
 
