@@ -10,5 +10,5 @@
 
 
 # 3. 기타자료
- - [팀 컨벤션](https://github.com/The-Picday-Labs/picday_front/wiki/---url을입력---)
+ - [팀 컨벤션](https://github.com/The-Picday-Labs/picday_front/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
  - [참고](https://github.com/The-Picday-Labs/picday_front/wiki/---url을입력---)
